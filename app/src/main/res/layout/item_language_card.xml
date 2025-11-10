@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="220dp"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp">
+
+    <!-- Lapisan utama kartu -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/white">
+
+        <!-- Banner header (warna diganti di adapter) -->
+        <RelativeLayout
+            android:id="@+id/banner_header"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:background="#2196F3"
+            android:padding="12dp">
+
+            <!-- Nama bahasa -->
+            <TextView
+                android:id="@+id/text_language"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="English"
+                android:textColor="@android:color/white"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-display" />
+
+            <!-- Ikon play (vector ic_play + lingkaran putih) -->
+            <ImageView
+                android:id="@+id/icon_play"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/ic_play"
+                android:background="@drawable/circle_white_bg"
+                android:scaleType="centerInside"
+                android:padding="8dp"
+                android:contentDescription="Play" />
+        </RelativeLayout>
+
+        <!-- Gambar bendera -->
+        <ImageView
+            android:id="@+id/image_flag"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_below="@id/banner_header"
+            android:layout_marginTop="4dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="flag" />
+
+        <!-- Teks “More →” -->
+        <TextView
+            android:id="@+id/text_more"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="16dp"
+            android:layout_marginBottom="8dp"
+            android:text="More →"
+            android:textColor="@android:color/darker_gray"
+            android:textSize="14sp" />
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>
